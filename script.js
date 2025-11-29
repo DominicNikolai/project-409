@@ -70,11 +70,9 @@ function createRaceDetails(race) {
     let titleEl = document.createElement('div');
     titleEl.classList.add('race-session-title');
     titleEl.innerHTML = session.name;
-
     let dateTimeEl = document.createElement('div');
     dateTimeEl.classList.add('race-session-datetime');
     dateTimeEl.innerHTML = sessionDateTime(session.date, session.time);
-
     headerEl.append(dateTimeEl, titleEl);
 
     //results
