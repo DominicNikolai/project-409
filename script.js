@@ -24,7 +24,6 @@ const dateformat = date => {
   date_date = ('0' + date.getDate()).slice(-2);
   date_month = ('0' + (date.getMonth() + 1)).slice(-2);
 
-  // return `${date_day} ${date_date}/${date_month}`;
   return `${date_date}/${date_month}`;
 };
 
