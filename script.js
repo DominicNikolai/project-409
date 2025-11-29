@@ -65,7 +65,6 @@ function createRaceDetails(race) {
   detailsTitle.innerText = `${race.gp.fullname}`;
 
   race.sessions.forEach(session => {
-    // header
     let headerEl = document.createElement('div');
     headerEl.classList.add('race-session-header');
     let titleEl = document.createElement('div');
